@@ -1,0 +1,40 @@
+{"audit_id": "0c9010bff3112fdb4c1d", "supports": false, "reason": "Defines complements, but gives no correction for overlap or the exactly-one count."}
+{"audit_id": "64a2eeaf06ee1899d3fb", "supports": false, "reason": "Reports group-level comparisons without a method for correcting overlap."}
+{"audit_id": "6644e3e341a1a914df6e", "supports": false, "reason": "Computes Gaussian overlap integrals, a different meaning of overlap."}
+{"audit_id": "9752d09cad05d65a458f", "supports": false, "reason": "Discusses an exclusion in insurance law."}
+{"audit_id": "bac689ec1d7bddebb5b9", "supports": false, "reason": "Search snippets for algebra worksheets and factoring calculators, with no applicable counting method."}
+{"audit_id": "cb2c38a82099541784e6", "supports": false, "reason": "Exercises and syllabus links do not explain inclusion-exclusion."}
+{"audit_id": "d63b2b5e34a3b31fe833", "supports": false, "reason": "Mentions inclusion-exclusion as an alternative but only works a complement for independent dice; it does not calculate disjoint membership from overlap counts."}
+{"audit_id": "ed66277ae11fda599c3c", "supports": false, "reason": "Works a repeated-trial complement and names inclusion-exclusion without presenting its overlap formula."}
+{"audit_id": "4820f0d8dabcc3d78551", "supports": false, "reason": "Uses equations metaphorically to discuss health, no set counting."}
+{"audit_id": "4c4393b446f217978943", "supports": false, "reason": "Explains bicycle geometry with trigonometry, not overlapping counts."}
+{"audit_id": "8cf6463a71241b937583", "supports": false, "reason": "News article uses common denominator idiomatically, with no counting."}
+{"audit_id": "cdf3ce15603c35c98f53", "supports": false, "reason": "Defines complement events rather than counting unordered groups."}
+{"audit_id": "d54935b4ce44a78718d6", "supports": false, "reason": "Aircraft vibration testing, no distinct selection count."}
+{"audit_id": "e5a2ec7672d0157819d9", "supports": false, "reason": "Political history uses mathematical language only idiomatically."}
+{"audit_id": "13de33a932d180948329", "supports": false, "reason": "Index of unrelated MATLAB problems, no calculation of an unordered selection."}
+{"audit_id": "4feebf5aadc8c495c23c", "supports": false, "reason": "Teamwork advice with no combinatorial count."}
+{"audit_id": "6bc064f3b9a245a0ef93", "supports": false, "reason": "Includes a Pascal triangle clue among site links, but no combination rule or analogous selection."}
+{"audit_id": "907d008a125af9bede61", "supports": false, "reason": "Lists combinations in a syllabus without showing an operation."}
+{"audit_id": "a16d9509cddc7db94cd5", "supports": false, "reason": "Order means a business purchase or work record, not a mathematical choice."}
+{"audit_id": "e18f8fae6cb8af23d76b", "supports": false, "reason": "Maintenance work-order templates, no combination procedure."}
+{"audit_id": "81c382f147fe51db635f", "supports": false, "reason": "Discusses physics and uses a die metaphor; it does not count assignments."}
+{"audit_id": "bf5f83b709a68d369bff", "supports": false, "reason": "Curriculum topics without a transferable permutation calculation."}
+{"audit_id": "e7f23502dec9eca208a9", "supports": false, "reason": "States a constraint satisfaction problem and its optimization goal, without counting ordered outcomes."}
+{"audit_id": "051758e7260ed07d4b1b", "supports": false, "reason": "Teamwork advice, with no ordered assignment count."}
+{"audit_id": "6ae782bb57be29f9e20f", "supports": false, "reason": "Introduces a dice game, but does not count choices mapped to distinct roles."}
+{"audit_id": "d296ef8df187eb99e0f4", "supports": false, "reason": "Defines complements and Bernoulli trials, no ordering procedure."}
+{"audit_id": "1e4d82f70dbe7674f96e", "supports": false, "reason": "Risk scoring uses probability times impact, but supplies no normalized average of credit-weighted scores."}
+{"audit_id": "bdb1791df8d68de1bb9b", "supports": false, "reason": "Uses cumulative binomial probability to define a score, not a weighted mean."}
+{"audit_id": "c0d3030dc4a5d431a91a", "supports": false, "reason": "Compares reported means, but does not show how to weight the scores by the provided credits."}
+{"audit_id": "dffe38087e3f6b5d8d3a", "supports": false, "reason": "Lists relative effects across clinical scales, without a weighted-sum and normalization calculation."}
+{"audit_id": "030d43de3820006be2ae", "supports": false, "reason": "Mentions moving weighted averages for image filtering, but supplies no arithmetic for pooling group means."}
+{"audit_id": "297a6ae8d888d1c68281", "supports": false, "reason": "Uses a simple average per tranche and only describes an overall equal-weight average, without deriving the unequal-size pooled mean."}
+{"audit_id": "366c96c2f69a92966e64", "supports": false, "reason": "Compares fictional time scales informally, with no method for pooling group means."}
+{"audit_id": "438a5a1461c316f50761", "supports": false, "reason": "Mentions a weighted average and its use in ranking, but supplies no pooled-total calculation."}
+{"audit_id": "455047d57f2f1f306a86", "supports": false, "reason": "All four option tranches have the same size; the example explicitly uses the simple mean and gives no general pooled-total operation for unequal sizes."}
+{"audit_id": "49cb67bb94eb9db59ebd", "supports": false, "reason": "Search and salary statistics do not provide a weighted pooling calculation."}
+{"audit_id": "723ab74e177dcda0c9cf", "supports": false, "reason": "Math classroom exercise describes evaluating expressions, not combining group means."}
+{"audit_id": "add0ede77af6a1c8a844", "supports": false, "reason": "Shows the unweighted arithmetic mean without accounting for separate group sizes."}
+{"audit_id": "d2e77ad2d15edcb49b76", "supports": false, "reason": "Discusses standard deviations of related investments, not pooling group totals."}
+{"audit_id": "ebf57b3f1bcb12778d58", "supports": false, "reason": "Names weighted average cost of capital without giving the calculation or weights."}

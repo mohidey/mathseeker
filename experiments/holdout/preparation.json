@@ -1,0 +1,40 @@
+{
+  "questions": 48,
+  "corpus_sizes": {
+    "old": 1000,
+    "evidence": 1000,
+    "vetted": 1000
+  },
+  "k": 3,
+  "context_per_passage": 1100,
+  "shared_texts": 1046,
+  "unique_near_duplicate_exclusions": 0,
+  "audit_questions": 24,
+  "audit_pairs": 150,
+  "selected_audit_ids": [
+    "MH01",
+    "MH05",
+    "MH06",
+    "MH08",
+    "MH10",
+    "MH11",
+    "MH14",
+    "MH15",
+    "MH19",
+    "MH20",
+    "MH22",
+    "MH24",
+    "MH25",
+    "MH27",
+    "MH29",
+    "MH31",
+    "MH33",
+    "MH35",
+    "MH38",
+    "MH39",
+    "MH42",
+    "MH44",
+    "MH46",
+    "MH47"
+  ]
+}

@@ -1,0 +1,813 @@
+{
+  "audit_labels": 150,
+  "retrieval": {
+    "old_raw": {
+      "hits": 2,
+      "n": 24
+    },
+    "old_condition": {
+      "hits": 5,
+      "n": 24
+    },
+    "evidence_raw": {
+      "hits": 2,
+      "n": 24
+    },
+    "evidence_condition": {
+      "hits": 5,
+      "n": 24
+    },
+    "evidence_coverage": {
+      "hits": 5,
+      "n": 24
+    },
+    "vetted_condition": {
+      "hits": 5,
+      "n": 24
+    },
+    "vetted_selective": {
+      "hits": 4,
+      "n": 24
+    }
+  },
+  "retrieval_paired_vs_old_raw": {
+    "old_condition": {
+      "n": 24,
+      "improved": 3,
+      "worsened": 0,
+      "change_percentage_points": 12.5,
+      "cluster_bootstrap_95pp": [
+        0.0,
+        26.9
+      ]
+    },
+    "evidence_raw": {
+      "n": 24,
+      "improved": 0,
+      "worsened": 0,
+      "change_percentage_points": 0.0,
+      "cluster_bootstrap_95pp": [
+        0.0,
+        0.0
+      ]
+    },
+    "evidence_condition": {
+      "n": 24,
+      "improved": 3,
+      "worsened": 0,
+      "change_percentage_points": 12.5,
+      "cluster_bootstrap_95pp": [
+        0.0,
+        26.9
+      ]
+    },
+    "evidence_coverage": {
+      "n": 24,
+      "improved": 3,
+      "worsened": 0,
+      "change_percentage_points": 12.5,
+      "cluster_bootstrap_95pp": [
+        0.0,
+        26.9
+      ]
+    },
+    "vetted_condition": {
+      "n": 24,
+      "improved": 3,
+      "worsened": 0,
+      "change_percentage_points": 12.5,
+      "cluster_bootstrap_95pp": [
+        0.0,
+        26.9
+      ]
+    },
+    "vetted_selective": {
+      "n": 24,
+      "improved": 3,
+      "worsened": 1,
+      "change_percentage_points": 8.333333333333334,
+      "cluster_bootstrap_95pp": [
+        -8.0,
+        26.1
+      ]
+    }
+  },
+  "answers": {
+    "direct:none": {
+      "correct": 1,
+      "n": 48,
+      "errors": 1
+    },
+    "direct:old_raw": {
+      "correct": 1,
+      "n": 48,
+      "errors": 5
+    },
+    "direct:evidence_condition": {
+      "correct": 0,
+      "n": 48,
+      "errors": 7
+    },
+    "calc:none": {
+      "correct": 13,
+      "n": 48,
+      "errors": 19
+    },
+    "calc:evidence_condition": {
+      "correct": 12,
+      "n": 48,
+      "errors": 12
+    },
+    "tools:none": {
+      "correct": 9,
+      "n": 48,
+      "errors": 29
+    },
+    "tools:old_raw": {
+      "correct": 5,
+      "n": 48,
+      "errors": 24
+    },
+    "tools:evidence_condition": {
+      "correct": 4,
+      "n": 48,
+      "errors": 27
+    },
+    "tools:evidence_coverage": {
+      "correct": 5,
+      "n": 48,
+      "errors": 25
+    },
+    "tools:vetted_selective": {
+      "correct": 5,
+      "n": 48,
+      "errors": 28
+    }
+  },
+  "answer_paired": {
+    "direct:old_raw vs direct:none": {
+      "n": 48,
+      "improved": 1,
+      "worsened": 1,
+      "change_percentage_points": 0.0,
+      "cluster_bootstrap_95pp": [
+        -6.2,
+        6.0
+      ]
+    },
+    "direct:evidence_condition vs direct:none": {
+      "n": 48,
+      "improved": 0,
+      "worsened": 1,
+      "change_percentage_points": -2.0833333333333335,
+      "cluster_bootstrap_95pp": [
+        -6.8,
+        0.0
+      ]
+    },
+    "calc:none vs direct:none": {
+      "n": 48,
+      "improved": 12,
+      "worsened": 0,
+      "change_percentage_points": 25.0,
+      "cluster_bootstrap_95pp": [
+        11.1,
+        39.6
+      ]
+    },
+    "calc:evidence_condition vs calc:none": {
+      "n": 48,
+      "improved": 4,
+      "worsened": 5,
+      "change_percentage_points": -2.0833333333333335,
+      "cluster_bootstrap_95pp": [
+        -14.3,
+        10.2
+      ]
+    },
+    "calc:evidence_condition vs direct:evidence_condition": {
+      "n": 48,
+      "improved": 12,
+      "worsened": 0,
+      "change_percentage_points": 25.0,
+      "cluster_bootstrap_95pp": [
+        12.8,
+        37.5
+      ]
+    },
+    "tools:none vs direct:none": {
+      "n": 48,
+      "improved": 8,
+      "worsened": 0,
+      "change_percentage_points": 16.666666666666668,
+      "cluster_bootstrap_95pp": [
+        4.5,
+        30.2
+      ]
+    },
+    "tools:old_raw vs tools:none": {
+      "n": 48,
+      "improved": 3,
+      "worsened": 7,
+      "change_percentage_points": -8.333333333333334,
+      "cluster_bootstrap_95pp": [
+        -22.2,
+        4.7
+      ]
+    },
+    "tools:old_raw vs direct:old_raw": {
+      "n": 48,
+      "improved": 4,
+      "worsened": 0,
+      "change_percentage_points": 8.333333333333334,
+      "cluster_bootstrap_95pp": [
+        2.0,
+        17.0
+      ]
+    },
+    "tools:evidence_condition vs tools:none": {
+      "n": 48,
+      "improved": 2,
+      "worsened": 7,
+      "change_percentage_points": -10.416666666666666,
+      "cluster_bootstrap_95pp": [
+        -23.5,
+        2.2
+      ]
+    },
+    "tools:evidence_condition vs direct:evidence_condition": {
+      "n": 48,
+      "improved": 4,
+      "worsened": 0,
+      "change_percentage_points": 8.333333333333334,
+      "cluster_bootstrap_95pp": [
+        2.0,
+        17.4
+      ]
+    },
+    "tools:evidence_coverage vs tools:none": {
+      "n": 48,
+      "improved": 3,
+      "worsened": 7,
+      "change_percentage_points": -8.333333333333334,
+      "cluster_bootstrap_95pp": [
+        -22.0,
+        4.8
+      ]
+    },
+    "tools:vetted_selective vs tools:none": {
+      "n": 48,
+      "improved": 0,
+      "worsened": 4,
+      "change_percentage_points": -8.333333333333334,
+      "cluster_bootstrap_95pp": [
+        -16.7,
+        -2.0
+      ]
+    }
+  },
+  "answer_by_concept": {
+    "direct:none": {
+      "binomial_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "hypergeometric_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "conditional_probability": {
+        "correct": 1,
+        "n": 4
+      },
+      "bayes_theorem": {
+        "correct": 0,
+        "n": 4
+      },
+      "inclusion_exclusion": {
+        "correct": 0,
+        "n": 4
+      },
+      "permutations": {
+        "correct": 0,
+        "n": 4
+      },
+      "combinations": {
+        "correct": 0,
+        "n": 4
+      },
+      "weighted_mean": {
+        "correct": 0,
+        "n": 4
+      },
+      "expected_value": {
+        "correct": 0,
+        "n": 4
+      },
+      "variance": {
+        "correct": 0,
+        "n": 4
+      },
+      "arithmetic_sequence": {
+        "correct": 0,
+        "n": 4
+      },
+      "quadratic_equations": {
+        "correct": 0,
+        "n": 4
+      }
+    },
+    "direct:old_raw": {
+      "binomial_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "hypergeometric_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "conditional_probability": {
+        "correct": 0,
+        "n": 4
+      },
+      "bayes_theorem": {
+        "correct": 0,
+        "n": 4
+      },
+      "inclusion_exclusion": {
+        "correct": 0,
+        "n": 4
+      },
+      "permutations": {
+        "correct": 0,
+        "n": 4
+      },
+      "combinations": {
+        "correct": 1,
+        "n": 4
+      },
+      "weighted_mean": {
+        "correct": 0,
+        "n": 4
+      },
+      "expected_value": {
+        "correct": 0,
+        "n": 4
+      },
+      "variance": {
+        "correct": 0,
+        "n": 4
+      },
+      "arithmetic_sequence": {
+        "correct": 0,
+        "n": 4
+      },
+      "quadratic_equations": {
+        "correct": 0,
+        "n": 4
+      }
+    },
+    "direct:evidence_condition": {
+      "binomial_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "hypergeometric_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "conditional_probability": {
+        "correct": 0,
+        "n": 4
+      },
+      "bayes_theorem": {
+        "correct": 0,
+        "n": 4
+      },
+      "inclusion_exclusion": {
+        "correct": 0,
+        "n": 4
+      },
+      "permutations": {
+        "correct": 0,
+        "n": 4
+      },
+      "combinations": {
+        "correct": 0,
+        "n": 4
+      },
+      "weighted_mean": {
+        "correct": 0,
+        "n": 4
+      },
+      "expected_value": {
+        "correct": 0,
+        "n": 4
+      },
+      "variance": {
+        "correct": 0,
+        "n": 4
+      },
+      "arithmetic_sequence": {
+        "correct": 0,
+        "n": 4
+      },
+      "quadratic_equations": {
+        "correct": 0,
+        "n": 4
+      }
+    },
+    "calc:none": {
+      "binomial_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "hypergeometric_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "conditional_probability": {
+        "correct": 1,
+        "n": 4
+      },
+      "bayes_theorem": {
+        "correct": 1,
+        "n": 4
+      },
+      "inclusion_exclusion": {
+        "correct": 0,
+        "n": 4
+      },
+      "permutations": {
+        "correct": 1,
+        "n": 4
+      },
+      "combinations": {
+        "correct": 3,
+        "n": 4
+      },
+      "weighted_mean": {
+        "correct": 0,
+        "n": 4
+      },
+      "expected_value": {
+        "correct": 2,
+        "n": 4
+      },
+      "variance": {
+        "correct": 4,
+        "n": 4
+      },
+      "arithmetic_sequence": {
+        "correct": 1,
+        "n": 4
+      },
+      "quadratic_equations": {
+        "correct": 0,
+        "n": 4
+      }
+    },
+    "calc:evidence_condition": {
+      "binomial_distribution": {
+        "correct": 1,
+        "n": 4
+      },
+      "hypergeometric_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "conditional_probability": {
+        "correct": 1,
+        "n": 4
+      },
+      "bayes_theorem": {
+        "correct": 0,
+        "n": 4
+      },
+      "inclusion_exclusion": {
+        "correct": 1,
+        "n": 4
+      },
+      "permutations": {
+        "correct": 0,
+        "n": 4
+      },
+      "combinations": {
+        "correct": 2,
+        "n": 4
+      },
+      "weighted_mean": {
+        "correct": 0,
+        "n": 4
+      },
+      "expected_value": {
+        "correct": 2,
+        "n": 4
+      },
+      "variance": {
+        "correct": 3,
+        "n": 4
+      },
+      "arithmetic_sequence": {
+        "correct": 2,
+        "n": 4
+      },
+      "quadratic_equations": {
+        "correct": 0,
+        "n": 4
+      }
+    },
+    "tools:none": {
+      "binomial_distribution": {
+        "correct": 1,
+        "n": 4
+      },
+      "hypergeometric_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "conditional_probability": {
+        "correct": 1,
+        "n": 4
+      },
+      "bayes_theorem": {
+        "correct": 0,
+        "n": 4
+      },
+      "inclusion_exclusion": {
+        "correct": 0,
+        "n": 4
+      },
+      "permutations": {
+        "correct": 0,
+        "n": 4
+      },
+      "combinations": {
+        "correct": 0,
+        "n": 4
+      },
+      "weighted_mean": {
+        "correct": 1,
+        "n": 4
+      },
+      "expected_value": {
+        "correct": 1,
+        "n": 4
+      },
+      "variance": {
+        "correct": 4,
+        "n": 4
+      },
+      "arithmetic_sequence": {
+        "correct": 1,
+        "n": 4
+      },
+      "quadratic_equations": {
+        "correct": 0,
+        "n": 4
+      }
+    },
+    "tools:old_raw": {
+      "binomial_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "hypergeometric_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "conditional_probability": {
+        "correct": 0,
+        "n": 4
+      },
+      "bayes_theorem": {
+        "correct": 1,
+        "n": 4
+      },
+      "inclusion_exclusion": {
+        "correct": 0,
+        "n": 4
+      },
+      "permutations": {
+        "correct": 0,
+        "n": 4
+      },
+      "combinations": {
+        "correct": 1,
+        "n": 4
+      },
+      "weighted_mean": {
+        "correct": 0,
+        "n": 4
+      },
+      "expected_value": {
+        "correct": 1,
+        "n": 4
+      },
+      "variance": {
+        "correct": 1,
+        "n": 4
+      },
+      "arithmetic_sequence": {
+        "correct": 1,
+        "n": 4
+      },
+      "quadratic_equations": {
+        "correct": 0,
+        "n": 4
+      }
+    },
+    "tools:evidence_condition": {
+      "binomial_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "hypergeometric_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "conditional_probability": {
+        "correct": 0,
+        "n": 4
+      },
+      "bayes_theorem": {
+        "correct": 1,
+        "n": 4
+      },
+      "inclusion_exclusion": {
+        "correct": 0,
+        "n": 4
+      },
+      "permutations": {
+        "correct": 0,
+        "n": 4
+      },
+      "combinations": {
+        "correct": 0,
+        "n": 4
+      },
+      "weighted_mean": {
+        "correct": 0,
+        "n": 4
+      },
+      "expected_value": {
+        "correct": 0,
+        "n": 4
+      },
+      "variance": {
+        "correct": 1,
+        "n": 4
+      },
+      "arithmetic_sequence": {
+        "correct": 2,
+        "n": 4
+      },
+      "quadratic_equations": {
+        "correct": 0,
+        "n": 4
+      }
+    },
+    "tools:evidence_coverage": {
+      "binomial_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "hypergeometric_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "conditional_probability": {
+        "correct": 0,
+        "n": 4
+      },
+      "bayes_theorem": {
+        "correct": 1,
+        "n": 4
+      },
+      "inclusion_exclusion": {
+        "correct": 1,
+        "n": 4
+      },
+      "permutations": {
+        "correct": 0,
+        "n": 4
+      },
+      "combinations": {
+        "correct": 0,
+        "n": 4
+      },
+      "weighted_mean": {
+        "correct": 0,
+        "n": 4
+      },
+      "expected_value": {
+        "correct": 0,
+        "n": 4
+      },
+      "variance": {
+        "correct": 1,
+        "n": 4
+      },
+      "arithmetic_sequence": {
+        "correct": 2,
+        "n": 4
+      },
+      "quadratic_equations": {
+        "correct": 0,
+        "n": 4
+      }
+    },
+    "tools:vetted_selective": {
+      "binomial_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "hypergeometric_distribution": {
+        "correct": 0,
+        "n": 4
+      },
+      "conditional_probability": {
+        "correct": 1,
+        "n": 4
+      },
+      "bayes_theorem": {
+        "correct": 0,
+        "n": 4
+      },
+      "inclusion_exclusion": {
+        "correct": 0,
+        "n": 4
+      },
+      "permutations": {
+        "correct": 0,
+        "n": 4
+      },
+      "combinations": {
+        "correct": 0,
+        "n": 4
+      },
+      "weighted_mean": {
+        "correct": 0,
+        "n": 4
+      },
+      "expected_value": {
+        "correct": 0,
+        "n": 4
+      },
+      "variance": {
+        "correct": 3,
+        "n": 4
+      },
+      "arithmetic_sequence": {
+        "correct": 1,
+        "n": 4
+      },
+      "quadratic_equations": {
+        "correct": 0,
+        "n": 4
+      }
+    }
+  },
+  "condition_pair_questions": {
+    "direct:none": {
+      "correct": 0,
+      "n": 20
+    },
+    "direct:old_raw": {
+      "correct": 1,
+      "n": 20
+    },
+    "direct:evidence_condition": {
+      "correct": 0,
+      "n": 20
+    },
+    "calc:none": {
+      "correct": 8,
+      "n": 20
+    },
+    "calc:evidence_condition": {
+      "correct": 6,
+      "n": 20
+    },
+    "tools:none": {
+      "correct": 5,
+      "n": 20
+    },
+    "tools:old_raw": {
+      "correct": 2,
+      "n": 20
+    },
+    "tools:evidence_condition": {
+      "correct": 1,
+      "n": 20
+    },
+    "tools:evidence_coverage": {
+      "correct": 1,
+      "n": 20
+    },
+    "tools:vetted_selective": {
+      "correct": 3,
+      "n": 20
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "protocol": "An LLM collaborator reviewed candidate passages before access to held-out test questions. Keep a readable transferable rule, worked calculation, or defining condition. Reject keywords alone, unsupported questions, navigation, and missing/misleading formulas. At most one passage per source URL and method. Unreviewed V1 broad fill is retained to hold budget constant.",
+  "budget": 1000,
+  "reviewed_targeted_candidates": 48,
+  "passed_candidate_review_before_page_dedup": 15,
+  "accepted_targeted_rows": 11,
+  "vetted_methods": {
+    "bayes": 1,
+    "binomial": 1,
+    "weighted_mean": 1,
+    "expected_value": 4,
+    "sample_variance": 1,
+    "simple_interest": 1,
+    "compound_interest": 1,
+    "conditional_probability": 1,
+    "linear_system": 1
+  },
+  "source_files": {
+    "fineweb-extension.jsonl": 1000
+  }
+}

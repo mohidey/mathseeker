@@ -1,0 +1,6 @@
+{
+  "source_cards": 8,
+  "source_questions": 18,
+  "retrieval_ranked_ids_unchanged_before_filter": true,
+  "status": "Exploratory analysis after the initial source-dependent results. Passage-level facts were checked against the same available raw span. Cards do not contain test outcomes or new question inputs."
+}

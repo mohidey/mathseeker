@@ -1,0 +1,31 @@
+{
+  "questions": 40,
+  "corpus_sizes": {
+    "old": 1000,
+    "evidence": 1000
+  },
+  "k": 3,
+  "context_per_passage": 1100,
+  "shared_texts": 1039,
+  "unique_near_duplicate_exclusions": 0,
+  "audit_questions": 16,
+  "audit_pairs": 121,
+  "selected_audit_ids": [
+    "MS04",
+    "MS05",
+    "MS08",
+    "MS10",
+    "MS13",
+    "MS16",
+    "MS19",
+    "MS21",
+    "MS25",
+    "MS27",
+    "MS30",
+    "MS31",
+    "MS34",
+    "MS36",
+    "MS37",
+    "MS38"
+  ]
+}

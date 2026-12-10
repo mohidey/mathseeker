@@ -1,0 +1,57 @@
+{"audit_id": "375746ef6ce7142fc49b", "supports": false, "reason": "Names a binomial distribution option for logistic regression without giving the count probability."}
+{"audit_id": "4a4f2b21dfb258814185", "supports": false, "reason": "Cookie production forecast and staffing optimization do not model repeated random draws."}
+{"audit_id": "75f7fc62c71aaa167b2e", "supports": false, "reason": "Time-series forecasting and inventory planning supply no Bernoulli count formula."}
+{"audit_id": "7a941cd98351c67ab477", "supports": false, "reason": "Reports a binomial significance cutoff without giving a formula for exactly k successes."}
+{"audit_id": "866eebdc2d8d2f164b6f", "supports": false, "reason": "An eventual absorption recurrence does not give probabilities for fixed-length success counts."}
+{"audit_id": "9d3a373b912eeaa07a5a", "supports": false, "reason": "Describes a Bernoulli event and its complement without providing the count calculation."}
+{"audit_id": "a0ba4f359a9dfac45a0d", "supports": false, "reason": "Compares discrete dice sums but supplies no repeated-success counting rule."}
+{"audit_id": "d41b1386802583b9c706", "supports": false, "reason": "The worked example only calculates at least one via the zero-success case, without a route to exactly two."}
+{"audit_id": "1a3ba718dd7144a13fd5", "supports": false, "reason": "A logistic-regression option does not describe the binomial probability calculation."}
+{"audit_id": "49fcc7e7c40699b3387b", "supports": false, "reason": "Solves an eventual stopping event rather than fixed-trial lower-tail probabilities."}
+{"audit_id": "4f95a77abc051ceb7c3d", "supports": false, "reason": "Defines complement events without showing how to compute the requested binomial tail."}
+{"audit_id": "93f3f69aebd329354ee5", "supports": false, "reason": "Demonstrates the zero-success complement only, leaving out the one-success term needed here."}
+{"audit_id": "a5a0c3590116c327f798", "supports": false, "reason": "Character alignment probabilities do not give a repeated-success model."}
+{"audit_id": "b019f23ea9b67e117b20", "supports": false, "reason": "A binomial significance threshold is reported without a reusable PMF."}
+{"audit_id": "f38752b4744a0e688b0b", "supports": false, "reason": "An algorithmic sample-sort complexity bound does not model a fixed number of replacement draws."}
+{"audit_id": "22b69bb3000db750a594", "supports": false, "reason": "Character alignment in a matrix does not count samples drawn from a finite population."}
+{"audit_id": "3a17b944f5669c44d9a1", "supports": false, "reason": "A passage about social conditions supplies no probability evidence."}
+{"audit_id": "95a3a78a06860ebb59f3", "supports": false, "reason": "Sample-sort terminology does not give a finite-population selection probability."}
+{"audit_id": "0648c8f9b1c5f3bcb982", "supports": false, "reason": "RNA graph edge weights do not support sampling without replacement."}
+{"audit_id": "1c0e59bced4e008bc574", "supports": false, "reason": "Weighted expected terms in an options contract do not model varying draw probabilities."}
+{"audit_id": "2f608b2befb964f089d2", "supports": false, "reason": "Discusses the weighted cost of capital rather than selecting subsets."}
+{"audit_id": "4307113193825ebc9b7f", "supports": false, "reason": "Image denoising weights do not model a draw or its complement."}
+{"audit_id": "65bc8e5336e0667361dc", "supports": false, "reason": "Probabilities from dice comparisons are not a model for draws with changing denominators."}
+{"audit_id": "71d31da02089bdd40eda", "supports": false, "reason": "Faculty allocation weighting is unrelated to finite population sampling."}
+{"audit_id": "8119e5183e4430cbf88a", "supports": false, "reason": "Constant-weight codeword sequences are unrelated to selecting weights from a bag."}
+{"audit_id": "95872457a0e75b21d177", "supports": false, "reason": "Asset standard deviations do not support subset counting."}
+{"audit_id": "a68a7b597873cbd7f5eb", "supports": false, "reason": "A weighted city score does not give successive draw probabilities."}
+{"audit_id": "a8dcd20ff4f5ff59fa52", "supports": false, "reason": "Sales-pipeline expected values do not count at least one success without replacement."}
+{"audit_id": "be4107ce9a91475d9fcb", "supports": false, "reason": "Financial tranche weighting is unrelated to the requested sampling model."}
+{"audit_id": "08473bf6791b4bbd6eb7", "supports": false, "reason": "Computes an unconditional complement probability rather than a ratio on conditioned outcomes."}
+{"audit_id": "4faabc366319169b220f", "supports": false, "reason": "A conditional mean over X greater than Y does not give a conditional probability or count joint successes."}
+{"audit_id": "69f7316c8c1e148aa835", "supports": false, "reason": "A dice minimum distribution does not condition on a sum and restrict the denominator."}
+{"audit_id": "7eead95a5d35edbab8a7", "supports": false, "reason": "The rolling-a-one complement example contains no conditioning event normalization."}
+{"audit_id": "9d2eaad650fbc56cc901", "supports": false, "reason": "Deals with a minimum over independent dice, not the ratio of outcomes meeting a sum condition."}
+{"audit_id": "addbe2147bea5fafc011", "supports": false, "reason": "Gives another dice game setup but no operational conditional ratio."}
+{"audit_id": "12de2ded3adec291b856", "supports": false, "reason": "Uses conditional density in financial forecasting without explaining the probability ratio."}
+{"audit_id": "2d0acd9f7ed94550ba7a", "supports": false, "reason": "Concerns extending definitions to null events, unlike the positive-probability conditioning here."}
+{"audit_id": "2ed1b99e13e764f998d7", "supports": false, "reason": "Null-event probability discussion gives no usable conditional count or denominator."}
+{"audit_id": "433b7138da010f15060d", "supports": false, "reason": "Names the right joint and conditioning terms but renders the division as a vertical bar and supplies no worked calculation."}
+{"audit_id": "536e71a257503163c874", "supports": false, "reason": "Odd/even definitions do not count a union of multiples or establish conditional probability."}
+{"audit_id": "58a706269098673619bf", "supports": false, "reason": "Philosophical conditionals do not supply a probability ratio or union count."}
+{"audit_id": "81182bc858ff56e1966d", "supports": false, "reason": "Definitions of natural numbers do not yield the conditional probability."}
+{"audit_id": "86a6e71fc8bceb6ad03d", "supports": false, "reason": "Computes an event probability from a dice sum, not divisibility-union conditioning."}
+{"audit_id": "ef9b8768f10c6e6b59b4", "supports": false, "reason": "A bibliography gives no reusable count or normalization method."}
+{"audit_id": "1ea35394130970efd59a", "supports": false, "reason": "Null-set conditioning gives no Bayes update for observed bruising."}
+{"audit_id": "395ee7553786d3b4e725", "supports": false, "reason": "An associative algebra crossed product is unrelated to source posterior probability."}
+{"audit_id": "43ae92f4b3330b00e2dc", "supports": false, "reason": "Reports Bayesian tree posteriors without an update procedure."}
+{"audit_id": "5a82d4d43d0f62fb2f06", "supports": true, "reason": "Gives a reusable prior-odds and likelihood-ratio update for the target orchard versus all others."}
+{"audit_id": "5c69f97fca78cd38174c", "supports": false, "reason": "Calculus maximization examples do not compute posterior probabilities."}
+{"audit_id": "8000a282df99d199a929", "supports": false, "reason": "General probability quotations give no transferable Bayes calculation."}
+{"audit_id": "8b509d22fe3080bd851a", "supports": true, "reason": "The explicit odds multiplication and conversion allow the posterior step after pooling the non-target orchards."}
+{"audit_id": "b552891c4fdb3dfdfaa2", "supports": true, "reason": "Shows how to turn a prior into odds and normalize the likelihood-ratio update back to probability."}
+{"audit_id": "c99a4d3e8f9659a2bcbd", "supports": true, "reason": "Despite a cropped opening, the intact odds-update and normalization formulas give the key reverse-conditioning step."}
+{"audit_id": "00c62239055c782ed668", "supports": true, "reason": "The worked weighted sum across dice outcomes illustrates exactly the law-of-total-probability denominator needed for Bayes."}
+{"audit_id": "3d59648a9c7b5043dce5", "supports": true, "reason": "A binary positive-test example gives a directly reusable prior-odds and likelihood-ratio update."}
+{"audit_id": "d087eff39029b6610aa2", "supports": false, "reason": "A cryptographic signature example does not reverse a conditional probability."}
+{"audit_id": "e04ddc98ddd05976bf8d", "supports": false, "reason": "Computes selected dice-sum probabilities but gives neither a weighted marginal nor the posterior ratio."}

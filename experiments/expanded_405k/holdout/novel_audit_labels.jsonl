@@ -1,0 +1,13 @@
+{"audit_id": "8e054ca1b41839e2ae00", "supports": false, "reason": "Different dice winning condition; no binomial distribution or independent repeated success calculation."}
+{"audit_id": "157427cd7b140a96448d", "supports": false, "reason": "Grade weighting calculation does not determine the chance of at least one success without replacement."}
+{"audit_id": "6dfb47c1fd5be1f8c362", "supports": false, "reason": "Two linear equations do not give inclusion-exclusion for three overlapping flag sets."}
+{"audit_id": "df0c0d7c33467107251c", "supports": false, "reason": "Asks about C(n,p) without supplying it, and answers only the factorial syntax."}
+{"audit_id": "e67d1a7e1d42a70b7639", "supports": false, "reason": "Summing expected impact does not normalize by total weights as required for the weighted score."}
+{"audit_id": "d0693572d6f30b1a42fc", "supports": true, "reason": "Works the weighted numerator divided by the total weight, directly analogous to the group mean."}
+{"audit_id": "98027408a70e49948e2a", "supports": true, "reason": "Uses average squared deviations and gives the unbiased correction N-ddof for ddof=1."}
+{"audit_id": "780c186407b7069301be", "supports": true, "reason": "Defines population variance by the mean of squared deviations, with default divisor N."}
+{"audit_id": "a42c99f671bffa0553b9", "supports": false, "reason": "Uses entire population in news titles with no statistical variance definition."}
+{"audit_id": "b9853d306859278a6c2b", "supports": false, "reason": "Biological population habitat discussion without a variance computation."}
+{"audit_id": "490dd38946504feba196", "supports": false, "reason": "Discusses matrix row reduction rather than recurrence and fixed additive differences."}
+{"audit_id": "acf78dcc6aec9919a392", "supports": false, "reason": "Band-matrix linear solver documentation does not invert the quadratic number of links."}
+{"audit_id": "c4875747c854cb382b35", "supports": false, "reason": "LU-based linear equations do not solve a one-variable quadratic."}

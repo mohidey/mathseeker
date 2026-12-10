@@ -1,0 +1,68 @@
+id	methods	reason
+85ce88341a717b427da57528		Cell biology experiment and t tests; no binomial trial rule.
+0881803e1dab1d49ec253ffc		The musician was not replaced; unrelated to sampling.
+5235f2fff87894ead1bbb8e8		Exceptional Popper probability for zero-probability conditions; no conventional calculation.
+203ae725e7ba2ff3f3fba996	bayes	Gives prior-to-odds, likelihood-ratio update, and odds-to-posterior formulas.
+1cf3cdbea8acb62e70d62382	binomial	Worked at-least-one special case with independent repeated dice trials and the complement product.
+8b2cf0f0ce23a342e58e3de5		Rotor implementation; no counting formula for ordered selections.
+bbe5a2c736b9d91a8bcd7ea2		Asks how to compute C(n,p) but does not provide that calculation.
+41eef3fc03e9a6d7f55b7efa	weighted_mean	Identifies count weights and explains that equal weights reduce the calculation to the simple mean.
+0ae48d0e34ccb5b7a50817ea	expected_value	Explicit probability-times-impact example and aggregation by summing risk scores.
+373cb58c266c414af7fdf788	sample_variance	Gives squared deviations from the sample mean and an n-1 worked calculation.
+184e6c269785fafb7e1b694f		Entire population refers to the people of a region, not a variance denominator.
+0a8d45b5f1a76c4f6c70e3b2		Common difference refers to differences in egg color.
+1a03980cc1f0cb89ce3fdd06	geometric_sequence	Explicit geometric series model with a fixed ratio between adjacent frequencies.
+87607806aeea80cd247ba1c1		Homework search fragments; no coherent elimination or substitution procedure.
+45582f2d222a07ebe4683754		Table of contents listing factoring and the quadratic formula.
+e7ebb7ed404266f2ba8ba0a2		Collection of questions without worked procedures.
+e02e51f69a2926ce90ab8e3c	simple_interest,compound_interest	Provides P times rate times periods and explains applying compound interest to accumulated interest.
+e6a958236107324cb0ccb692		Independent biology experiments; no repeated-trial rule or binomial computation.
+1383bea9587b0269d49f3cb5	conditional_probability	States the event intersection divided by the conditioning event probability.
+900c87b13c5cf1b3edd81cbc	bayes	Gives sensitivity/specificity likelihood ratio and posterior odds equations; overlaps a selected excerpt from the same page.
+ac224fe1930c0e2fec0b7a27		Order refers to graphics-editor actions.
+fe731739836b42eab9acc2d0		Order does not matter refers to maintenance work-order forms.
+b4ecf11a2eee443434e6c056	weighted_mean	Counts determine weights and equal counts reduce to the simple mean; overlaps a selected excerpt from one page.
+930947447362ec9ddf0c380a	expected_value	Worked expectation using outcome times probability and sum over outcomes.
+f789c168c23a100504d33685		Chi-squared exposition mentions sample variance without computing it.
+4c18e2ec5e79b27144fb3477		Entire population is sociopolitical phrasing; no variance content.
+af83063122111cce95409191		Difference describes payroll rounding, not arithmetic sequences.
+eacab639e8beca8067d80d83	geometric_sequence	Describes the same common-ratio frequency model as another excerpt from this page.
+75afe8827a583dcce2158a90	linear_system	Describes augmented matrix construction and forward elimination/back substitution.
+38fe42b51eb7886e81e2dbec		Calculator UI and output features, not an executable quadratic computation.
+e87f5e4bf2ae5539824bf8a6		Quiz questions without answers or method.
+70519f9f3e964819b629e50f		Medical modeling description with missing conditional formulas; no explicit Bayes update.
+dba75885d309f3a6d659f009		Cyclic code permutations without a general ordered selection count.
+314f66a597f0f752f589feae		EPS uses weighted average as an input without explaining its calculation.
+e0c05814011d1cdbf584bc4c		Expected zero is a model assumption; no expectation rule.
+61841493364582c0710d2fb3		Entire population refers to salamanders, not variance.
+cd5f086d434a1bb788201c76		Homework page search fragments without transferable procedure.
+14c0a2509d05b99050182a5f		The scanned solution has the quadratic formula and key expressions missing.
+b6e1fcae60654b84411751ca		Compound interest occurs only as an analogy.
+ee62784d1b00207fb00a14ad		Joint probability mentioned in an abstract without calculation.
+05dbdbe1d766ec58bbbd7c55		Mentions a weighted scoring scheme; the explicit division formula is for a different simple average.
+c0a33b7cd2528ee35aaa6aa4		Expected value is an unanswered exercise.
+4f32c1cfd6a20c53718f852b	linear_system	Gives reduced row echelon and the inconsistent-row criterion; overlaps another excerpt from the same page.
+96e04adf082cdca6f3c0577d		Wrong attempted quadratic formula result is embedded in a fourth-degree factorization discussion.
+a8a0d62db1103a2f92971108		Index description says weighted average without computation.
+97d2b74a9946748d5dd854b4	expected_value	Multiplies outcome-specific values by probabilities and adds them in a worked example.
+f402039c6fff2eac0e3e3d4c	linear_system	Explains making two coefficients opposites and adding to eliminate a variable.
+d9385f5f7c8732118ea0a9eb		Collection of questions without a quadratic method.
+67269613dfece2e26282a1b5		Identifies weights in an administrative plan but does not give how to compute the score.
+251dc6e9701467a6618187a7	expected_value	Defines expected value as sum of deal values times win probabilities.
+23ec96e1a87d5ffe51061095		Unrelated garbled page stitches math terms into a technical manual.
+ee536e4b74ff1654702f5604		Calculator outputs and promotional copy; no quadratic procedure.
+788107b8c9b9b0a4ed92f049		Reports a volume-weighted price without a formula or worked example.
+46f984e484971efc9b2a3e3b	expected_value	Gives probability-times-impact rule for two-outcome risk; overlaps the fuller example on the same page.
+3f6072e12c4ed3b8cc8078b3		Calculator search landing page without elimination steps.
+cf8085738f9c37b9a18b3ebd		Garbled mixed-topic page names completing the square without its steps.
+d5202e13c3c4a8c502e32f7f		Reports WACC as an input without a weighted mean computation.
+13ffded0c034e1c1fe1b9ada		Orthogonal complements exposition loses the relevant equations and does not give elimination/substitution.
+52ed4dddb32f9b1bc2f82850		Unrelated SEO text contains a math page title only.
+5c22020d0c0baa68f07233d2		Weighted-average exercise has no worked solution in this excerpt.
+2e9119dd47a968ef228d5bfb		Calculator listing includes an incorrect definition of singular matrix.
+3eb02ab25fb9ec1641660404		Weighted-average investment description without a computation.
+515f7d0086d6b020496b28ec		Garbled concatenation with math terms embedded in unrelated prose.
+90d0409a62aa0286ceab8fc2		Weighted average mentioned in a salary report with no weights or procedure.
+343525af1b4e6d821119783c		Useful likelihood-ratio preliminaries but the posterior calculation is outside this excerpt.
+99f29e848a5ec22828941c70		Homework search fragments asking for the number of solutions.
+ec77e9d07b02690478a06677		Quiz introduction and unsolved questions without the interest calculation.

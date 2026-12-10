@@ -1,0 +1,25 @@
+{
+  "protocol": "Post-holdout exploratory corpus expansion. 13 vetted method passages carried from the earlier review, plus 3 independently checked applicable excerpts from the added 100k FineWeb pages. Keep raw text and source offsets. Fill remaining slots from the original library.",
+  "budget": 1000,
+  "reviewed_targeted_candidates": 16,
+  "passed_candidate_review_before_page_dedup": 16,
+  "accepted_targeted_rows": 16,
+  "vetted_methods": {
+    "bayes": 1,
+    "binomial": 1,
+    "weighted_mean": 2,
+    "expected_value": 5,
+    "sample_variance": 2,
+    "geometric_sequence": 1,
+    "simple_interest": 1,
+    "compound_interest": 1,
+    "conditional_probability": 1,
+    "linear_system": 2,
+    "population_variance": 1
+  },
+  "source_files": {
+    "fineweb-extension.jsonl": 995,
+    "fineweb.jsonl": 2,
+    "fineweb-v2-extra1.jsonl": 3
+  }
+}

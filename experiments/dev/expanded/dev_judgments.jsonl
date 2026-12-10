@@ -1,0 +1,63 @@
+{"audit_id": "280ba0f507e8fd50b0dd", "supports": false, "reason": "Continuous constraint-control distribution instead of a binomial count."}
+{"audit_id": "31a0178b57a263bde7fe", "supports": false, "reason": "Comparison of two dice sums; no repeated Bernoulli mass or complement."}
+{"audit_id": "5edf71478eb1cd5c407a", "supports": false, "reason": "Unbounded competing-outcome stopping process rather than a fixed number of trials."}
+{"audit_id": "7876c386ad038e23ae70", "supports": false, "reason": "Dice-sum comparison does not show the Bernoulli count or multiply the failure probabilities."}
+{"audit_id": "78cff1b5d13cfc1c5a51", "supports": false, "reason": "Uses binomial significance as a metric but does not explain a probability calculation."}
+{"audit_id": "7db8e1fbd5908b9c9e90", "supports": false, "reason": "Names binomial regression without giving a success-count or complement calculation."}
+{"audit_id": "d19d6a97f47346321b3b", "supports": false, "reason": "Introduces event complements and a single Bernoulli trial; does not give the fixed-trial at-least-one calculation."}
+{"audit_id": "152652cc0d8d839f24e0", "supports": false, "reason": "Hypergeometric here is a special function for integrals, not the sampling distribution."}
+{"audit_id": "3b2be292780bf389402d", "supports": false, "reason": "Unexplained poker counts and bankroll optimization do not show how to count the sampled subsets."}
+{"audit_id": "5a9e68437b7477a72ac9", "supports": false, "reason": "Computes sample variance and the coefficient of variation."}
+{"audit_id": "986aab44b4081f524f3d", "supports": false, "reason": "Explains event complements but gives no without-replacement probability or subset counting method."}
+{"audit_id": "9d751583e72eb9c007dc", "supports": false, "reason": "Continuous constraint-control distribution does not address finite-population sampling."}
+{"audit_id": "9d8860e5aeb5ef90e0d2", "supports": false, "reason": "Search-pattern alignment does not give a relevant finite-population sampling calculation."}
+{"audit_id": "bd07d833a470aea0f4c3", "supports": false, "reason": "Computes sample variance rather than a sampling probability."}
+{"audit_id": "ea6f718b815db02e7f63", "supports": false, "reason": "A discussion asking how to calculate combinations; it does not provide a usable answer for the finite sampling method."}
+{"audit_id": "f23fb55cb54b974be65d", "supports": false, "reason": "Discusses the coefficient of variation and estimating a sample mean."}
+{"audit_id": "47d06985b9184d8b0d27", "supports": false, "reason": "Reports Bayesian phylogenetic results without a method for computing the reversed conditional."}
+{"audit_id": "81e18cdccd5576dc0063", "supports": false, "reason": "The diagnostic-odds discussion gives conversions, but the passage does not define the full likelihood ratio or show the weighted normalization for the two sources."}
+{"audit_id": "8a539eb45a433cd3864d", "supports": false, "reason": "Addresses conditional probability at probability-zero events; no Bayes update."}
+{"audit_id": "9a9b047aa600a2f16c49", "supports": false, "reason": "Compares dice sums, without reversing conditioning or weighting over source priors."}
+{"audit_id": "9c28785847ee3645725f", "supports": false, "reason": "Sums dice outcomes, without computing the posterior probability of a source."}
+{"audit_id": "b6c56771351846257871", "supports": false, "reason": "Shows how to use an already-known likelihood ratio, but does not state how to obtain it from the given source-specific likelihoods or perform normalization across the sources."}
+{"audit_id": "e59b158de6b16b0bec84", "supports": false, "reason": "Continuous risk-control probability, with no conditional reversal among sources."}
+{"audit_id": "179dbe54d2a24337530a", "supports": false, "reason": "Risk matrices use probability and multiplication in a different context; no ordered selection count."}
+{"audit_id": "344faa5d51e919febc7e", "supports": false, "reason": "The example divides by factorial to impose a particular fixed letter order; does not show counting assignments of k distinct roles from n volunteers."}
+{"audit_id": "53828df0772ca3e27406", "supports": false, "reason": "Assumes a random permutation for a probability inequality, without deriving the count of selections assigned to roles."}
+{"audit_id": "6b3c494311c60fdb7e55", "supports": false, "reason": "Computes covariance for room-return indicators; does not teach ordered assignment counting."}
+{"audit_id": "9ad2e3f14fccae50dd39", "supports": false, "reason": "Manufacturing dimensional tolerance analysis, not assignment counting."}
+{"audit_id": "c1415adb26b857c8aa72", "supports": false, "reason": "Permutation testing in gene expression data does not explain counting ordered selections."}
+{"audit_id": "eead3534d27ddc097229", "supports": false, "reason": "Advertisement for assignment help; no ordered counting procedure."}
+{"audit_id": "0cbefe137cb3b1fe3b64", "supports": false, "reason": "Reports factors contributing to clinical indices but gives no normalized weighted-sum calculation."}
+{"audit_id": "0fb1c3bbcda7d62c4475", "supports": false, "reason": "Mentions a weighted scoring scale and one category weight but no complete weighted mean operation."}
+{"audit_id": "1221107c8ceeedd1c2d4", "supports": false, "reason": "Mentions the weighted average cost of capital without working out how a weighted mean is computed."}
+{"audit_id": "2955f82e504022ea3a59", "supports": false, "reason": "Search snippets for linear equations, not an explanation of weighted means."}
+{"audit_id": "30327c9321a19bd14840", "supports": false, "reason": "Uses the number of options as a weighting variable but only discusses equal-weight tranches and does not state the general weighted sum calculation."}
+{"audit_id": "430505b4728b4d89da39", "supports": false, "reason": "Relates a variable's standard deviation to a multiplier; does not describe a weighted mean."}
+{"audit_id": "558f3938bec21c1dd654", "supports": false, "reason": "Mentions a weighted sum of risk terms, without giving the normalization or a weighted average calculation."}
+{"audit_id": "ae36f658ea7194a29aec", "supports": false, "reason": "Example has four equal tranches and explicitly reduces to a simple mean; it does not show how unequal weights enter the calculation."}
+{"audit_id": "c4dd3a62a31c4a56f5b5", "supports": false, "reason": "Uses a moving weighted average for satellite analysis without giving the formula."}
+{"audit_id": "d1fc3bae3ab2da813640", "supports": false, "reason": "Compares group means and standard deviations; does not aggregate using unequal weights."}
+{"audit_id": "08122a03a24735788f1c", "supports": false, "reason": "Defines a noncentral chi-square distribution; does not estimate variance with denominator n-1."}
+{"audit_id": "79e7988c6d6fe9bd7c38", "supports": true, "reason": "States and works through sample variance using the sum of squared deviations divided by n-1."}
+{"audit_id": "8f0cb8ad665cb022b4f8", "supports": false, "reason": "Mentions sample variance in testing without defining the unbiased estimator."}
+{"audit_id": "e4fcb29c7d4d261033eb", "supports": true, "reason": "Gives a worked sample variance calculation with the n-1 denominator."}
+{"audit_id": "ed3337013031a733e78d", "supports": false, "reason": "Computes variance of a theoretical indicator and introduces covariance."}
+{"audit_id": "f03505e0bd410d1379d5", "supports": false, "reason": "Defines coefficient of variation and describes finding the sample mean only."}
+{"audit_id": "f4ddb5bb2df2869bdde3", "supports": false, "reason": "Bayesian imaging calibration discussion; no unbiased sample variance method."}
+{"audit_id": "4727bb3ad84c7dc67110", "supports": false, "reason": "Sudoku row and matrix indexing are unrelated to an additive sequence."}
+{"audit_id": "5645d134df4f3686a0d9", "supports": false, "reason": "Intervals between clinical observations; no arithmetic-sequence rule."}
+{"audit_id": "66c075852fb9e21db9b9", "supports": false, "reason": "Explains arithmetic mean and average deviation; no constant-increment sequence."}
+{"audit_id": "7a221997925ca4d51d4e", "supports": false, "reason": "Payroll rounding information; no arithmetic progression."}
+{"audit_id": "a3b467b13245c758c902", "supports": false, "reason": "Chicken-egg production narrative; no constant-increment sequence."}
+{"audit_id": "b0fdf8e9dc1428774302", "supports": false, "reason": "Discusses trial-and-error sequences of differences, without the fixed-increment nth-term rule."}
+{"audit_id": "e137d20233b53ecfb245", "supports": false, "reason": "Spreadsheet experiments for maximizing a function; no arithmetic sequence formula."}
+{"audit_id": "e3c2c9d8b79b2b396ce1", "supports": false, "reason": "Parity and modular arithmetic, not an arithmetic progression."}
+{"audit_id": "08fe8fef80a776c863f1", "supports": false, "reason": "Lists geometry exercises without turning an area constraint into a quadratic or solving it."}
+{"audit_id": "352882b2b7bbada5f234", "supports": false, "reason": "Lists standard quadratic-solving methods as headings, without explaining or demonstrating one."}
+{"audit_id": "8c65372ccac86cfadc67", "supports": false, "reason": "Solves a different geometry problem by area subtraction and Pythagoras, without a quadratic-solving method."}
+{"audit_id": "9508e2fdfe54c4aef9af", "supports": false, "reason": "Instructions for using a calculator interface do not provide the area model or an actual quadratic-solving procedure."}
+{"audit_id": "d3713e0d0b51f148f18c", "supports": false, "reason": "Computes sound-based wind velocities with vector magnitude, not roots of an area equation."}
+{"audit_id": "dd064b654dea6c7e5ee0", "supports": false, "reason": "Unclear homework-service advertisement; no coherent rectangular area model or root-check procedure."}
+{"audit_id": "df912aa4a66b3b717cea", "supports": false, "reason": "Recognizes that both roots should meet an interval constraint, but the quoted quadratic formula and roots are missing, leaving no usable solving procedure."}
+{"audit_id": "f194a500ab5a52d08ef6", "supports": false, "reason": "Explains functions via a linear constant-speed example rather than solving a quadratic."}

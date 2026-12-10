@@ -1,0 +1,17 @@
+id	methods	reason
+203ae725e7ba2ff3f3fba996	bayes	Carried over from initial independently reviewed 305k corpus.
+1cf3cdbea8acb62e70d62382	binomial	Carried over from initial independently reviewed 305k corpus.
+41eef3fc03e9a6d7f55b7efa	weighted_mean	Carried over from initial independently reviewed 305k corpus.
+0ae48d0e34ccb5b7a50817ea	expected_value	Carried over from initial independently reviewed 305k corpus.
+373cb58c266c414af7fdf788	sample_variance	Carried over from initial independently reviewed 305k corpus.
+1a03980cc1f0cb89ce3fdd06	geometric_sequence	Carried over from initial independently reviewed 305k corpus.
+e02e51f69a2926ce90ab8e3c	simple_interest,compound_interest	Carried over from initial independently reviewed 305k corpus.
+1383bea9587b0269d49f3cb5	conditional_probability	Carried over from initial independently reviewed 305k corpus.
+930947447362ec9ddf0c380a	expected_value	Carried over from initial independently reviewed 305k corpus.
+75afe8827a583dcce2158a90	linear_system	Carried over from initial independently reviewed 305k corpus.
+97d2b74a9946748d5dd854b4	expected_value	Carried over from initial independently reviewed 305k corpus.
+f402039c6fff2eac0e3e3d4c	linear_system	Carried over from initial independently reviewed 305k corpus.
+251dc6e9701467a6618187a7	expected_value	Carried over from initial independently reviewed 305k corpus.
+c0c7ba9ecab123b13af0c9e4	weighted_mean	Worked normalized sum of value times weight, including division by total weight.
+bc90c7e424853cbac3d44d98	sample_variance,population_variance	Explicit squared deviations and N-ddof divisor. The default population average uses N, the unbiased sample uses ddof=1.
+eea5e8bcaa6e75c5c7c713aa	expected_value	Explicit instruction to multiply each outcome's value by its probability and sum. Linearity applies across states.

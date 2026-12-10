@@ -1,0 +1,99 @@
+{
+  "requested_rows": 1000,
+  "selected_rows": 1000,
+  "verified_original_spans": 1000,
+  "fineweb_document_counts": {
+    "fineweb-extension.jsonl": 225000
+  },
+  "procedure_candidates": 54,
+  "candidate_method_counts": {
+    "binomial": 2,
+    "hypergeometric": 1,
+    "conditional_probability": 3,
+    "bayes": 4,
+    "inclusion_exclusion": 1,
+    "permutations": 2,
+    "combinations": 1,
+    "weighted_mean": 10,
+    "expected_value": 7,
+    "sample_variance": 2,
+    "population_variance": 1,
+    "arithmetic_sequence": 1,
+    "geometric_sequence": 0,
+    "linear_system": 14,
+    "quadratic": 4,
+    "compound_interest": 1,
+    "simple_interest": 1
+  },
+  "selected_method_counts": {
+    "binomial": 2,
+    "hypergeometric": 1,
+    "conditional_probability": 3,
+    "bayes": 3,
+    "inclusion_exclusion": 1,
+    "permutations": 2,
+    "combinations": 1,
+    "weighted_mean": 10,
+    "expected_value": 7,
+    "sample_variance": 2,
+    "population_variance": 1,
+    "arithmetic_sequence": 1,
+    "geometric_sequence": 0,
+    "linear_system": 9,
+    "quadratic": 4,
+    "compound_interest": 1,
+    "simple_interest": 1
+  },
+  "selection_stage_counts": {
+    "balanced:binomial": 2,
+    "balanced:hypergeometric": 1,
+    "balanced:conditional_probability": 3,
+    "balanced:bayes": 2,
+    "balanced:inclusion_exclusion": 1,
+    "balanced:permutations": 2,
+    "balanced:combinations": 1,
+    "balanced:weighted_mean": 10,
+    "balanced:expected_value": 7,
+    "balanced:sample_variance": 2,
+    "balanced:population_variance": 1,
+    "balanced:arithmetic_sequence": 1,
+    "balanced:linear_system": 8,
+    "balanced:quadratic": 4,
+    "balanced:compound_interest": 1,
+    "procedure_backfill": 2,
+    "broad_math_backfill": 952
+  },
+  "source_file_counts": {
+    "fineweb-extension.jsonl": 1000
+  },
+  "distinct_domains": 589,
+  "formula_count": 169,
+  "sources": [
+    {
+      "dataset": "HuggingFaceFW/fineweb",
+      "config": "sample-10BT",
+      "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+      "shards": [
+        {
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/002_00000.parquet",
+          "first_row": 0,
+          "rows": 75000,
+          "remote_bytes_read": 168394004
+        },
+        {
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/003_00000.parquet",
+          "first_row": 0,
+          "rows": 75000,
+          "remote_bytes_read": 167349074
+        },
+        {
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/004_00000.parquet",
+          "first_row": 0,
+          "rows": 75000,
+          "remote_bytes_read": 166855316
+        }
+      ],
+      "raw_jsonl_sha256": "821f7b1f5e9f7b7d5f563a7fd3b3877b4f73c0a0d5539c16d97ea344cec9eee2"
+    }
+  ]
+}

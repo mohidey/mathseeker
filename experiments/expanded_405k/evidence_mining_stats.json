@@ -1,0 +1,145 @@
+{
+  "requested_rows": 1000,
+  "selected_rows": 1000,
+  "verified_original_spans": 1000,
+  "fineweb_document_counts": {
+    "fineweb-extension.jsonl": 225000,
+    "fineweb.jsonl": 80000,
+    "fineweb-v2-extra1.jsonl": 100000
+  },
+  "procedure_candidates": 98,
+  "candidate_method_counts": {
+    "binomial": 2,
+    "hypergeometric": 2,
+    "conditional_probability": 4,
+    "bayes": 5,
+    "inclusion_exclusion": 1,
+    "permutations": 4,
+    "combinations": 3,
+    "weighted_mean": 14,
+    "expected_value": 10,
+    "sample_variance": 3,
+    "population_variance": 3,
+    "arithmetic_sequence": 2,
+    "geometric_sequence": 2,
+    "linear_system": 23,
+    "quadratic": 11,
+    "compound_interest": 9,
+    "simple_interest": 4
+  },
+  "selected_method_counts": {
+    "binomial": 2,
+    "hypergeometric": 2,
+    "conditional_probability": 4,
+    "bayes": 4,
+    "inclusion_exclusion": 1,
+    "permutations": 4,
+    "combinations": 3,
+    "weighted_mean": 14,
+    "expected_value": 10,
+    "sample_variance": 3,
+    "population_variance": 3,
+    "arithmetic_sequence": 2,
+    "geometric_sequence": 2,
+    "linear_system": 18,
+    "quadratic": 11,
+    "compound_interest": 7,
+    "simple_interest": 4
+  },
+  "selection_stage_counts": {
+    "balanced:binomial": 2,
+    "balanced:hypergeometric": 2,
+    "balanced:conditional_probability": 4,
+    "balanced:bayes": 2,
+    "balanced:inclusion_exclusion": 1,
+    "balanced:permutations": 4,
+    "balanced:combinations": 3,
+    "balanced:weighted_mean": 14,
+    "balanced:expected_value": 10,
+    "balanced:sample_variance": 3,
+    "balanced:population_variance": 3,
+    "balanced:arithmetic_sequence": 2,
+    "balanced:geometric_sequence": 2,
+    "balanced:linear_system": 16,
+    "balanced:quadratic": 11,
+    "balanced:compound_interest": 4,
+    "balanced:simple_interest": 3,
+    "procedure_backfill": 4,
+    "broad_math_backfill": 910
+  },
+  "source_file_counts": {
+    "fineweb-extension.jsonl": 958,
+    "fineweb-v2-extra1.jsonl": 23,
+    "fineweb.jsonl": 19
+  },
+  "distinct_domains": 599,
+  "formula_count": 178,
+  "sources": [
+    {
+      "dataset": "HuggingFaceFW/fineweb",
+      "config": "sample-10BT",
+      "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+      "shards": [
+        {
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/002_00000.parquet",
+          "first_row": 0,
+          "rows": 75000,
+          "remote_bytes_read": 168394004
+        },
+        {
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/003_00000.parquet",
+          "first_row": 0,
+          "rows": 75000,
+          "remote_bytes_read": 167349074
+        },
+        {
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/004_00000.parquet",
+          "first_row": 0,
+          "rows": 75000,
+          "remote_bytes_read": 166855316
+        }
+      ],
+      "raw_jsonl_sha256": "821f7b1f5e9f7b7d5f563a7fd3b3877b4f73c0a0d5539c16d97ea344cec9eee2"
+    },
+    {
+      "dataset": "HuggingFaceFW/fineweb",
+      "config": "sample-10BT",
+      "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+      "shards": [
+        {
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/000_00000.parquet",
+          "first_row": 0,
+          "rows": 40000,
+          "remote_bytes_read": 939332631
+        },
+        {
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/001_00000.parquet",
+          "first_row": 0,
+          "rows": 40000,
+          "remote_bytes_read": 871645993
+        }
+      ],
+      "raw_jsonl_sha256": "9c95b0be0b015235e9c3420f6b26eaa09e66143e34a32a91e1a5175e76abddd3"
+    },
+    {
+      "dataset": "HuggingFaceFW/fineweb",
+      "config": "sample-10BT",
+      "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+      "shards": [
+        {
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/005_00000.parquet",
+          "first_row": 0,
+          "rows": 50000,
+          "remote_bytes_read": 116926356
+        },
+        {
+          "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/006_00000.parquet",
+          "first_row": 0,
+          "rows": 50000,
+          "remote_bytes_read": 117255859
+        }
+      ],
+      "raw_jsonl_sha256": "346982e3289dae3b86d7e537513e9e872547deed9b4d206eba12ab9c99be1697"
+    }
+  ]
+}

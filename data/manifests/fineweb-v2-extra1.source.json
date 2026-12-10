@@ -1,0 +1,20 @@
+{
+  "dataset": "HuggingFaceFW/fineweb",
+  "config": "sample-10BT",
+  "revision": "9bb295ddab0e05d785b879661af7260fed5140fc",
+  "shards": [
+    {
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/005_00000.parquet",
+      "first_row": 0,
+      "rows": 50000,
+      "remote_bytes_read": 116926356
+    },
+    {
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb/resolve/9bb295ddab0e05d785b879661af7260fed5140fc/sample/10BT/006_00000.parquet",
+      "first_row": 0,
+      "rows": 50000,
+      "remote_bytes_read": 117255859
+    }
+  ],
+  "raw_jsonl_sha256": "346982e3289dae3b86d7e537513e9e872547deed9b4d206eba12ab9c99be1697"
+}

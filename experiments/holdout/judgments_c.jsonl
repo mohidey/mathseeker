@@ -1,0 +1,53 @@
+{"audit_id": "11c336e08d2b93a4da78", "supports": true, "reason": "Explicit sum of outcome values with probability weights."}
+{"audit_id": "1d4791959c3e54998741", "supports": false, "reason": "Point-slope line equation is unrelated."}
+{"audit_id": "45e76ae4900d1a123b82", "supports": false, "reason": "Asset-return mean and standard deviation assumptions omit the expectation calculation."}
+{"audit_id": "45f8a954e572cb66e004", "supports": false, "reason": "Variance multiplier, no expected reward calculation."}
+{"audit_id": "5bbf9469e7441381081a", "supports": false, "reason": "Mentions reward functions and policies without a numeric probability-weighted expectation."}
+{"audit_id": "60766223ce737feebb63", "supports": false, "reason": "Lists expected payoffs but no explicit way to derive them from outcomes."}
+{"audit_id": "9955b75f93b70cb7892c", "supports": true, "reason": "Computes probability times impact then sums the expected components, transferable as a weighted sum."}
+{"audit_id": "a359b315afbbe6f579fa", "supports": true, "reason": "Expresses expectation as the sum of each value k times its probability."}
+{"audit_id": "cae451ece0cda041f5eb", "supports": true, "reason": "Uses equally likely face averaging and also the discrete weighted expectation."}
+{"audit_id": "ec3d435ca11f1b17c3f4", "supports": false, "reason": "Weighting is only described as a ranking design and does not show the actual calculation."}
+{"audit_id": "fc06fb9cc684f9262b62", "supports": true, "reason": "Worked expectation by averaging values over equiprobable cases, directly reusable for equally likely cards."}
+{"audit_id": "0de00fc5a14b1a6cf4e9", "supports": false, "reason": "Asset class variance assumptions do not give expected sums for finite discrete outcomes."}
+{"audit_id": "266d8b4903a9eff80251", "supports": true, "reason": "Shows a probability-weighted value and explicitly adds the resulting expected component values."}
+{"audit_id": "2e47c80fd11edcf02591", "supports": false, "reason": "Uses recursive eventual-event probability, with the waiting-time expectation cut off."}
+{"audit_id": "5cfc5190604402f3ece2", "supports": false, "reason": "Vaguely describes city weights without a calculation for unequal-probability outcomes."}
+{"audit_id": "9bbaba9e70ad10998fcb", "supports": false, "reason": "Only works a different equal-case mean; dice expectation problem remains unanswered in the shown segment."}
+{"audit_id": "9be45ec1127ff3ed55e0", "supports": true, "reason": "Shows the probability-weighted sum across unequal outcomes, a key step for each container."}
+{"audit_id": "9d6aa0c0a33d892a54f6", "supports": false, "reason": "Classroom algebra activity does not provide a probability calculation."}
+{"audit_id": "c47ed0df78c1a32a84f1", "supports": true, "reason": "Shows the probability-weighted expectation over several mutually exclusive values."}
+{"audit_id": "d1398ae6708944bb0dcb", "supports": false, "reason": "Discusses films and time scales without an expected value calculation."}
+{"audit_id": "de6edf8a5cf17829b630", "supports": true, "reason": "Uses linearity for independent dice and explicitly sums k times its probability."}
+{"audit_id": "2b2db59ec85a744d0ce1", "supports": false, "reason": "Gives the coefficient of variation and mean, without the sample-variance calculation."}
+{"audit_id": "3eb86cad88d7daace1da", "supports": true, "reason": "Worked sum of squared deviations divided by n-1 for a sample."}
+{"audit_id": "5e4582e52593cfff6faa", "supports": true, "reason": "Explicit n-1 denominator and worked calculation of squared deviations."}
+{"audit_id": "69968b611758db59139d", "supports": false, "reason": "Computes the distribution variance of a Bernoulli indicator, not the unbiased sample estimator."}
+{"audit_id": "760d967d8a9583b4c707", "supports": false, "reason": "Calibration topic language without the variance formula."}
+{"audit_id": "c6063c3e5781e9b22d89", "supports": false, "reason": "Mentions sample variance to describe chi-square testing, without computing it."}
+{"audit_id": "01d3c53c5f9b490a8a4d", "supports": false, "reason": "Strain-gauge instrumentation, no population calculation."}
+{"audit_id": "0a3bf2cf8126c24bf6e2", "supports": false, "reason": "Finance vocabulary without squared deviations or denominator."}
+{"audit_id": "1f85bb1b3e6649308b81", "supports": false, "reason": "Population refers to a medical study, no population variance."}
+{"audit_id": "777759c90ac1354f1f89", "supports": false, "reason": "Uses absolute deviations, a different statistic from squared-deviation variance."}
+{"audit_id": "85bb7a77c4c8a97e928e", "supports": false, "reason": "Mentions population size but no population variance calculation."}
+{"audit_id": "8944fc0730ed9ac8429e", "supports": false, "reason": "Reports coefficient of variation and sample mean, not population variance."}
+{"audit_id": "8af93032368e7af7898a", "supports": false, "reason": "Medical severity research, no variance method."}
+{"audit_id": "fa597280a9d373f32c17", "supports": false, "reason": "Worked example uses n-1, inconsistent with a complete population."}
+{"audit_id": "514cecdc38d8b4a65357", "supports": false, "reason": "Sudoku row coordinates, no additive recurrence."}
+{"audit_id": "7d62aacc0ff2d629b8e5", "supports": false, "reason": "Zero-row difference iteration is not a fixed decrement per row."}
+{"audit_id": "ed77a39e3a4fbeafdb60", "supports": false, "reason": "Bingo layout ranges give no method to determine an arithmetic sequence index."}
+{"audit_id": "b6243a2c2ba5f4752b72", "supports": false, "reason": "Cereal brand and advertising, not additive progression."}
+{"audit_id": "d7692dc05805318f29ad", "supports": false, "reason": "Differential cone-draining model, not fixed additive steps."}
+{"audit_id": "e561dd9ecd6e9ca7f06a", "supports": false, "reason": "Experimental protocol, no constant height decrement or progression."}
+{"audit_id": "4067c7d5d3fa15650567", "supports": false, "reason": "Ball motion illustration is linear, no quadratic-root selection."}
+{"audit_id": "4d0ed3733e65419b35b5", "supports": false, "reason": "Quantum spin evolution, no target quadratic solving."}
+{"audit_id": "646fd2f2cf4c08aa8411", "supports": false, "reason": "Calculus derivative describes speed, not solving for target height."}
+{"audit_id": "75c934f425c6e3749eb5", "supports": false, "reason": "Financial derivatives are unrelated to the trajectory equation."}
+{"audit_id": "fc9ff522b159a0d56021", "supports": false, "reason": "Spline regression abstract provides no quadratic equation method."}
+{"audit_id": "06ccb8ac959f2360d911", "supports": false, "reason": "Statistical permutation repetitions, not the endpoint inverse calculation."}
+{"audit_id": "11ff6c02eeadce915f4a", "supports": false, "reason": "Cyclic code constraints give no useful quadratic solution."}
+{"audit_id": "3ee915272748cfda0185", "supports": false, "reason": "Letter-permutation probability does not invert unordered pair count."}
+{"audit_id": "87341c3fe50c0a95fec6", "supports": false, "reason": "Matrix multiplication associativity is irrelevant."}
+{"audit_id": "a990e792aba398421fcd", "supports": false, "reason": "A related polynomial factor occurs as a denominator in another problem, with no endpoint inversion."}
+{"audit_id": "d843eb2b7736c3b02599", "supports": false, "reason": "Programming challenge constraints give no valid quadratic step."}
+{"audit_id": "f783c1a6d2cca74b1d99", "supports": false, "reason": "Permutation variance is mathematically unrelated to solving the link-count equation."}

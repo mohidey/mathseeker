@@ -1,0 +1,59 @@
+{"audit_id": "280ba0f507e8fd50b0dd", "supports": false, "reason": "Normal constraint probabilities, not independent Bernoulli trials."}
+{"audit_id": "31a0178b57a263bde7fe", "supports": false, "reason": "Dice sum comparison does not give the alert event or its complement."}
+{"audit_id": "5edf71478eb1cd5c407a", "supports": false, "reason": "An eventual absorption recurrence does not determine a fixed-length alert tail."}
+{"audit_id": "7876c386ad038e23ae70", "supports": false, "reason": "Sums disjoint dice outcomes but gives no binomial or no-alert calculation."}
+{"audit_id": "78cff1b5d13cfc1c5a51", "supports": false, "reason": "Names a cumulative binomial threshold without a reusable probability rule."}
+{"audit_id": "7db8e1fbd5908b9c9e90", "supports": false, "reason": "Discusses logistic regression, not computing a binomial count probability."}
+{"audit_id": "d19d6a97f47346321b3b", "supports": false, "reason": "Defines complements but gives no fixed-trial PMF or multiplication of all failure probabilities."}
+{"audit_id": "152652cc0d8d839f24e0", "supports": false, "reason": "Confluent hypergeometric function in an integral is not a sampling distribution."}
+{"audit_id": "3b2be292780bf389402d", "supports": false, "reason": "Gambling utility table does not show counting without replacement."}
+{"audit_id": "5a9e68437b7477a72ac9", "supports": false, "reason": "Sample variance formulas do not count favorable subsets."}
+{"audit_id": "986aab44b4081f524f3d", "supports": false, "reason": "Generic complement definition supplies no count of defect-free subsets."}
+{"audit_id": "9d751583e72eb9c007dc", "supports": false, "reason": "Normal constraint model is unrelated to restricted finite samples."}
+{"audit_id": "9d8860e5aeb5ef90e0d2", "supports": false, "reason": "Character search model does not count uniformly drawn subsets."}
+{"audit_id": "bd07d833a470aea0f4c3", "supports": false, "reason": "Sample variance does not support the required hypergeometric calculation."}
+{"audit_id": "f23fb55cb54b974be65d", "supports": false, "reason": "Coefficient of variation is unrelated to the selection event."}
+{"audit_id": "47d06985b9184d8b0d27", "supports": false, "reason": "Reports posterior values from a tree without the update rule."}
+{"audit_id": "81e18cdccd5576dc0063", "supports": true, "reason": "Gives the equivalent likelihood-ratio update and explicit conversion of a prior probability to odds."}
+{"audit_id": "8a539eb45a433cd3864d", "supports": false, "reason": "Discusses conditioning on null events, not reverse conditioning for positive-probability branches."}
+{"audit_id": "9a9b047aa600a2f16c49", "supports": false, "reason": "Dice sum enumeration does not supply the reversed conditional calculation."}
+{"audit_id": "9c28785847ee3645725f", "supports": false, "reason": "Computes event probabilities from a dice table, not a prior-likelihood update."}
+{"audit_id": "b6c56771351846257871", "supports": true, "reason": "Explicit Bayesian odds update and posterior probability normalization support the key reversal."}
+{"audit_id": "e59b158de6b16b0bec84", "supports": false, "reason": "A normal approximation to constraint violations does not reverse branches."}
+{"audit_id": "179dbe54d2a24337530a", "supports": false, "reason": "Risk ranking and multiplication of severity by probability do not count assignments."}
+{"audit_id": "344faa5d51e919febc7e", "supports": false, "reason": "Counts the chance of one order among fully selected symbols, not ordered role assignment from a larger pool."}
+{"audit_id": "53828df0772ca3e27406", "supports": false, "reason": "Assumes a random permutation but supplies no counting expression for distinct role assignments."}
+{"audit_id": "9ad2e3f14fccae50dd39", "supports": false, "reason": "Engineering tolerance accumulation does not count permutations."}
+{"audit_id": "c1415adb26b857c8aa72", "supports": false, "reason": "Uses permutations in a null test without giving a transferable count formula."}
+{"audit_id": "eead3534d27ddc097229", "supports": false, "reason": "Assignment-writing advertisement is unrelated to combinatorial assignments."}
+{"audit_id": "0cbefe137cb3b1fe3b64", "supports": false, "reason": "Lists relative score contributions without a reusable weighted mean calculation."}
+{"audit_id": "0fb1c3bbcda7d62c4475", "supports": false, "reason": "Reports applying fixed weights to city metrics without the combination rule or group-size weights."}
+{"audit_id": "1221107c8ceeedd1c2d4", "supports": false, "reason": "Names a weighted average of capital without explaining the numerator or weights."}
+{"audit_id": "22793cfc26e1c09ea787", "supports": false, "reason": "Standardized scale scores do not show aggregation by group size."}
+{"audit_id": "2955f82e504022ea3a59", "supports": false, "reason": "Linear systems material does not give a weighted average."}
+{"audit_id": "30327c9321a19bd14840", "supports": true, "reason": "Worked aggregation uses each group's count as its weight for the average of subgroup values."}
+{"audit_id": "430505b4728b4d89da39", "supports": false, "reason": "Linear model of return standard deviations does not aggregate group means."}
+{"audit_id": "558f3938bec21c1dd654", "supports": false, "reason": "Mentions a weighted risk sum without normalization or group-size weights."}
+{"audit_id": "ae36f658ea7194a29aec", "supports": true, "reason": "Explicitly identifies subgroup counts as the weights used to average group-level values."}
+{"audit_id": "c4dd3a62a31c4a56f5b5", "supports": false, "reason": "Image-patch similarity weights are not group-size weights and no averaging expression is supplied."}
+{"audit_id": "79e7988c6d6fe9bd7c38", "supports": true, "reason": "Computes squared deviations from the sample mean and explicitly divides by n−1."}
+{"audit_id": "8f0cb8ad665cb022b4f8", "supports": false, "reason": "References sample variance in a chi-square context without computing it."}
+{"audit_id": "e4fcb29c7d4d261033eb", "supports": true, "reason": "Gives the sample-variance denominator and a numerical squared-deviation example."}
+{"audit_id": "ed3337013031a733e78d", "supports": false, "reason": "Computes a Bernoulli indicator variance about a distribution, not unbiased sample variance."}
+{"audit_id": "f03505e0bd410d1379d5", "supports": false, "reason": "Defines a coefficient of variation and sample mean without the sample-variance rule."}
+{"audit_id": "f4ddb5bb2df2869bdde3", "supports": false, "reason": "Calibration posterior probabilities do not give sample variance."}
+{"audit_id": "4727bb3ad84c7dc67110", "supports": false, "reason": "Matrix row coordinates do not model constant additive differences."}
+{"audit_id": "5645d134df4f3686a0d9", "supports": false, "reason": "Labor progression describes time intervals, not an arithmetic sequence."}
+{"audit_id": "66c075852fb9e21db9b9", "supports": false, "reason": "Arithmetic mean and deviation are different operations from an arithmetic progression."}
+{"audit_id": "7a221997925ca4d51d4e", "supports": false, "reason": "Rounding payroll differences do not give a constant increment rule."}
+{"audit_id": "b0fdf8e9dc1428774302", "supports": false, "reason": "Constructed rows of successive absolute differences do not give the n-th term of a constant difference progression."}
+{"audit_id": "e137d20233b53ecfb245", "supports": false, "reason": "Optimization examples and row counts do not yield the arithmetic progression rule."}
+{"audit_id": "e3c2c9d8b79b2b396ce1", "supports": false, "reason": "Modular arithmetic examples do not solve a constant difference sequence."}
+{"audit_id": "08fe8fef80a776c863f1", "supports": false, "reason": "Geometry proof prompts do not set up or solve a quadratic area relationship."}
+{"audit_id": "16653d6a8a42bbae0cc4", "supports": false, "reason": "An outline names quadratic methods but supplies neither the formula nor a worked operation."}
+{"audit_id": "352882b2b7bbada5f234", "supports": false, "reason": "An outline mentions quadratic equations without a useable calculation."}
+{"audit_id": "8c65372ccac86cfadc67", "supports": false, "reason": "A Pythagorean area identity for another figure does not give the rectangle's root calculation."}
+{"audit_id": "d3713e0d0b51f148f18c", "supports": false, "reason": "Vector wind velocities and Pythagorean addition do not furnish the area quadratic."}
+{"audit_id": "dd064b654dea6c7e5ee0", "supports": false, "reason": "The promotional passage offers an incoherent rule instead of a valid area or root calculation."}
+{"audit_id": "df912aa4a66b3b717cea", "supports": false, "reason": "Formula and root expressions are missing from the excerpt, leaving only a vague reference to roots and constraints."}
+{"audit_id": "f194a500ab5a52d08ef6", "supports": false, "reason": "Linear rolling-ball example gives no quadratic setup or root selection."}

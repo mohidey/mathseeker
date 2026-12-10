@@ -1,0 +1,9 @@
+{
+  "questions": 18,
+  "source_clusters": 8,
+  "source_hit_at_3": {
+    "text_raw": 18,
+    "source_aware": 18
+  },
+  "intended_scope": "Exploratory source-dependent calculations. Exact page constants or conventions are intentionally absent from the question. Source mappings are used only for scoring."
+}

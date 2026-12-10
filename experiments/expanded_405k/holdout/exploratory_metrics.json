@@ -1,0 +1,55 @@
+{
+  "independent_holdout_reused": true,
+  "notes": "Same 24 questions as primary blind audit, supplemental corpus review occurred after primary holdout.",
+  "additional_audited_pairs": 13,
+  "scores": {
+    "old_raw": {
+      "hits": 2,
+      "n": 24,
+      "question_ids": [
+        "MH15",
+        "MH38"
+      ],
+      "received_any_passage": 24
+    },
+    "old_condition": {
+      "hits": 5,
+      "n": 24,
+      "question_ids": [
+        "MH14",
+        "MH15",
+        "MH33",
+        "MH35",
+        "MH38"
+      ],
+      "received_any_passage": 24
+    },
+    "evidence_condition": {
+      "hits": 7,
+      "n": 24,
+      "question_ids": [
+        "MH14",
+        "MH15",
+        "MH31",
+        "MH33",
+        "MH35",
+        "MH38",
+        "MH39"
+      ],
+      "received_any_passage": 24
+    },
+    "vetted_selective": {
+      "hits": 6,
+      "n": 24,
+      "question_ids": [
+        "MH14",
+        "MH31",
+        "MH33",
+        "MH35",
+        "MH38",
+        "MH39"
+      ],
+      "received_any_passage": 10
+    }
+  }
+}

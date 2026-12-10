@@ -1,0 +1,9 @@
+{
+  "selected_main": "evidence_condition",
+  "selection_basis": "Before holdout, a blinded 8-question development check on an earlier same-source corpus had raw 1/8, old+condition 2/8, evidence+condition 3/8, coverage 3/8. Condition is simpler. Other branches remain disclosed.",
+  "primary_retrieval": "Five retrieval ablations on the same 225000 FineWeb source docs, 1000 entries per library, 3 visible excerpts, plus vetted selective retrieval",
+  "primary_end_to_end": "Paired exact-numeric scoring of all 48 independently authored held-out problems, comparing direct, arithmetic, and specialized symbolic execution with common model and context bounds. No gold fields sent to model.",
+  "evidence_audit": "Two questions per concept selected by fixed hash before reading retrieval results; blind criterion checks applicable method in actual shown passage, not method-tag agreement.",
+  "benchmark_sha256": "76e246cc78c904ca024db9686b3de2c939ec1c8890a26805c569705a7a676b4d",
+  "outcome_policy": "Report tested ablations and error counts, distinguish development and held-out results, finite taxonomy and confidence intervals. No post-holdout filtering or model change to improve the main comparison."
+}
